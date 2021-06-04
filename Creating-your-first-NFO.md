@@ -2,7 +2,10 @@
 
 Once you have the program running, it should be quite self explanatory!   
 As you can see from the images below, you can fill in the fields with the information you can find on the show.  
-_Please use direct links in the images (e.g ending in .jpg or .png)_  
+
+_Please use direct links in the images (e.g ending in .jpg or .png)_   
+For finding the headshots, I go to Google Images and search `Idina Menzel actress headshot` (Replace Idina Menzel with the performer in question)  
+Once you find one you like, right click and `Copy Image Address` or `Copy Image Link` - you can then paste into the program.
 
 ![Windows-NFO Builder](https://i.imgur.com/1qFyff9.png)
 ![Linux-NFO Builder](https://i.imgur.com/6VFaivu.png)
