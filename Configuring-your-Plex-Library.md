@@ -28,4 +28,10 @@ For example:
 Finally, within Plex, choose the 3 dots menu when viewing the item and `Refresh Metadata`.   
 You can also do this from `Library > Manage Library > Refresh All Metadata` for bulk additions   
 ![Image](https://i.imgur.com/ITVs7Uh.png)
-![Image](https://i.imgur.com/0d8V7iu.png)
+![Image](https://i.imgur.com/0d8V7iu.png)   
+
+
+You should now have nice metadata for all of your shows!    
+![Mean Girls](https://i.imgur.com/wWNIcwQ.png)    
+![Six!](https://i.imgur.com/GFuKpd8.png)    
+![Wicked](https://i.imgur.com/qYrVcJM.png)
