@@ -7,4 +7,4 @@
     b. Under the `General` tab, under the heading `Allow apps downloaded from` you will need to allow it to run    
 4. Follow [Creating your first NFO](https://github.com/pekempy/NFOBuilder/wiki/Creating-your-first-NFO)
 
-![MacOS](https://i.imgur.com/wICZX1k.png)
+![MacOS](https://i.imgur.com/lx5IKTI.png)
