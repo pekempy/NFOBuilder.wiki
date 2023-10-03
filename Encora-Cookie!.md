@@ -1,3 +1,5 @@
+**PLEASE NOTE - THIS SECTION IS NON FUNCTIONAL CURRENTLY**
+
 To get the cookie for the encora lookup to work, you'll need to log into https://beta.encora.it/login once (note, registration does not work)
 
 After logging in, go to your F12 browser menu -> Storage tab -> Local storage.
