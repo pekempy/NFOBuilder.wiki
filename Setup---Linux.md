@@ -1,6 +1,6 @@
 # Setup - Linux
 
-1. Download the [latest release](https://github.com/pekempy/NFOBuilder/releases/latest) choosing the `NFOBuilder-linux-release.AppImage`
+1. Download the [latest release](https://github.com/pekempy/NFOBuilder/releases/latest) choosing the `NFOBuilder-linux.AppImage`
 2. Double click the .AppImage
 3. Follow [Creating your first NFO](https://github.com/pekempy/NFOBuilder/wiki/Creating-your-first-NFO)
 
