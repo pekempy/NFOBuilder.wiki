@@ -7,3 +7,4 @@
 4. [Setup - 🍎 MacOS](https://github.com/pekempy/NFOBuilder/wiki/Setup-MacOS)
 5. [Creating your first NFO](https://github.com/pekempy/NFOBuilder/wiki/Creating-your-first-NFO)
 6. [Configuring your Plex Library](https://github.com/pekempy/NFOBuilder/wiki/Configuring-your-Plex-Library)
+7. [👨‍💻 Get your Encora API Key](https://github.com/pekempy/NFOBuilder/wiki/Encora-API)
