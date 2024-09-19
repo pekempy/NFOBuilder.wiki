@@ -8,6 +8,12 @@ Place this folder into your Plex Plugins folder:
 2. Move `XBMCnfoMoviesImporter.bundle` to `Plex Media Server\Plug-ins` folder
 3. Restart your Plex Media Server
 
+> [!NOTE]  
+> It should look something like this:     
+![image](https://github.com/user-attachments/assets/a3ad362d-6405-4b21-9bb9-a42d1688240a)    
+Inside the folder should be `Contents` folder, `.gitignore` file, and `README.md` file
+
+
 ## Configuring Plex
 Let's say we're setting up a new library as usual, from the sidebar click +  
 ![Image](https://i.imgur.com/ObFH9Mf.png)  
