@@ -109,6 +109,7 @@ In the NFO this is an `<actor />` object containing `<name />`, `<role />`, `<th
        <thumb>https://thebwhagency.co.uk/wp-content/uploads/2019/11/Georgia-Frost-Main-Headshot.jpg</thumb>
        <type>Actor</type>
    </actor>
-</movie>```
+</movie>
+```
 
 </details>
