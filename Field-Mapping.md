@@ -3,40 +3,40 @@
 This page will explain which fields in Plex will be populated by the fields in the NFO Creator.
 
 #### Show Name
-This sets the `Title`, `Original Title`, and `Sort Title` in Plex.
+This sets the `Title`, `Original Title`, and `Sort Title` in Plex.    
 In the NFO these are `<title/>`, `<originaltitle />` and `<sorttitle />` in the `<movie />` object
 
 #### Show Poster
-This sets the Poster in Plex.
+This sets the Poster in Plex.    
 In the NFO this is `<thumb />` in the `<movie />` object
 
 #### Performance Date
-This sets the `Originally Available` in Plex.
-In the NFO this is `<premiered />`, `<releasedate />`, and `<year />` in the `<movie />` object.
+This sets the `Originally Available` in Plex.    
+In the NFO this is `<premiered />`, `<releasedate />`, and `<year />` in the `<movie />` object.    
 _The `Year` object is extracted from the date_
 
 #### Location
-This sets the `Studio` in Plex.
+This sets the `Studio` in Plex.    
 In the NFO this is `<studio />` in the `<movie />` object.
 
 #### Master Name
-This sets the `Tags` -> `Director` in Plex.
+This sets the `Tags` -> `Director` in Plex.    
 In the NFO this is `<director />` in the `<movie />` object.
 
 #### Genres Checkboxes
-This sets the `Tags` -> `Genres` in Plex
+This sets the `Tags` -> `Genres` in Plex    
 In the NFO this is multiple `<genre />` objects inside the `<movie />` object
 
 #### NFT checkbox
-This sets the `Content Rating` in Plex
+This sets the `Content Rating` in Plex    
 In the NFO this is multiple `<certification />` tags in the `<movie />` object, which have multiple countries covered.
 
 #### Synopsis
-This sets the `Summary` in Plex
+This sets the `Summary` in Plex    
 In the NFO this is `<plot />` in the `<movie />` object.
 
-#### Cast Members table
-In Plex this doesn't display anywhere in the edit data, but the cast will be displayed for the recording.
+#### Cast Members table    
+In Plex this doesn't display anywhere in the edit data, but the cast will be displayed for the recording.    
 In the NFO this is an `<actor />` object containing `<name />`, `<role />`, `<thumb />`, and `<type />`
 
 <details>
