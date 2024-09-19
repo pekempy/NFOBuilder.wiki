@@ -1,6 +1,7 @@
 ## Adding the Plug-in  
 
 So to start with, download [XBMCnfoMoviesImporter.bundle-for-plex](https://github.com/gboudreau/XBMCnfoMoviesImporter.bundle/archive/master.zip) and rename it to `XBMCnfoMoviesImporter.bundle`.
+If you wish to have posters included from NFOBuilder, please instead use [Bubba8291's XBMCnfoMoviesImporter fork](https://github.com/Bubba8291/XBMCnfoMoviesImporter.bundle/archive/master.zip), and name it `XBMCnfoMoviesImporter.bundle`
 
 Place this folder into your Plex Plugins folder:
 1. Find your [Plex Media Server Data folder](https://support.plex.tv/articles/202915258-where-is-the-plex-media-server-data-directory-located/)
