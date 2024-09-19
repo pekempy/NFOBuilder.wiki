@@ -40,7 +40,7 @@ In Plex this doesn't display anywhere in the edit data, but the cast will be dis
 In the NFO this is an `<actor />` object containing `<name />`, `<role />`, `<thumb />`, and `<type />`
 
 <details>
-<summary>Complete NFO example</summary>
+<summary>Complete NFO example: Death Drop-2021-11-01.nfo</summary>
 
 ```<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <movie>
